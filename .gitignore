@@ -1,0 +1,11 @@
+# Runtime data — never commit your real expenses
+expenses.db
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Exported files
+expenses_export.csv
+*.csv
